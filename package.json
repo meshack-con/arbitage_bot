@@ -1,0 +1,14 @@
+{
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^7.0.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^25.9.3",
+    "dotenv": "^17.4.2",
+    "ethers": "^6.16.0",
+    "hardhat": "^3.9.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  },
+  "type": "module"
+}
